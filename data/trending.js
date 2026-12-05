@@ -1,60 +1,12 @@
 window.TRENDING_DATA = {
-  "fetched_at": "2026-12-04T01:44:18Z",
+  "fetched_at": "2026-12-05T08:47:02Z",
   "repos": [
-    {
-      "full_name": "4lwayz/portwatch-vi",
-      "name": "portwatch-vi",
-      "owner": "4lwayz",
-      "description": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
-      "stars": 8363,
-      "language": "JavaScript",
-      "url": "https://github.com/4lwayz/portwatch-vi",
-      "topics": []
-    },
-    {
-      "full_name": "QuixiAI/nvdriver",
-      "name": "nvdriver",
-      "owner": "QuixiAI",
-      "description": "暂无描述",
-      "stars": 6340,
-      "language": "Rust",
-      "url": "https://github.com/QuixiAI/nvdriver",
-      "topics": []
-    },
-    {
-      "full_name": "EL4CTEO/fast-anything",
-      "name": "fast-anything",
-      "owner": "EL4CTEO",
-      "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
-      "stars": 5864,
-      "language": "Rust",
-      "url": "https://github.com/EL4CTEO/fast-anything",
-      "topics": [
-        "agent-skills",
-        "ai-agents",
-        "claude-code"
-      ]
-    },
-    {
-      "full_name": "alesha-pro/llm.asm",
-      "name": "llm.asm",
-      "owner": "alesha-pro",
-      "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
-      "stars": 5559,
-      "language": "Assembly",
-      "url": "https://github.com/alesha-pro/llm.asm",
-      "topics": [
-        "assembly",
-        "avx2",
-        "bare-metal"
-      ]
-    },
     {
       "full_name": "wrong-nebula/forma",
       "name": "forma",
       "owner": "wrong-nebula",
       "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
-      "stars": 5232,
+      "stars": 8274,
       "language": "Rust",
       "url": "https://github.com/wrong-nebula/forma",
       "topics": [
@@ -64,11 +16,35 @@ window.TRENDING_DATA = {
       ]
     },
     {
+      "full_name": "nvdriver/nvdriver",
+      "name": "nvdriver",
+      "owner": "nvdriver",
+      "description": "暂无描述",
+      "stars": 6737,
+      "language": "Rust",
+      "url": "https://github.com/nvdriver/nvdriver",
+      "topics": []
+    },
+    {
+      "full_name": "alesha-pro/llm.asm",
+      "name": "llm.asm",
+      "owner": "alesha-pro",
+      "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
+      "stars": 5912,
+      "language": "Assembly",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "topics": [
+        "assembly",
+        "avx2",
+        "bare-metal"
+      ]
+    },
+    {
       "full_name": "nexu-io/opengame",
       "name": "opengame",
       "owner": "nexu-io",
       "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
-      "stars": 5221,
+      "stars": 5560,
       "language": "TypeScript",
       "url": "https://github.com/nexu-io/opengame",
       "topics": [
@@ -82,7 +58,7 @@ window.TRENDING_DATA = {
       "name": "Reloc",
       "owner": "Reukix",
       "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
-      "stars": 4741,
+      "stars": 4880,
       "language": "Swift",
       "url": "https://github.com/Reukix/Reloc",
       "topics": []
@@ -92,7 +68,7 @@ window.TRENDING_DATA = {
       "name": "f-ck_data_brokers",
       "owner": "gary23w",
       "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
-      "stars": 4388,
+      "stars": 4610,
       "language": "Python",
       "url": "https://github.com/gary23w/f-ck_data_brokers",
       "topics": [
@@ -106,7 +82,7 @@ window.TRENDING_DATA = {
       "name": "100x-engineer-skill",
       "owner": "DeadInternetStudios",
       "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
-      "stars": 4003,
+      "stars": 4339,
       "language": "JavaScript",
       "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
       "topics": [
@@ -116,14 +92,38 @@ window.TRENDING_DATA = {
       ]
     },
     {
-      "full_name": "readmet3xt-lab/foxhound",
-      "name": "foxhound",
-      "owner": "readmet3xt-lab",
-      "description": "A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D 12 and GPU shaders translated to PC Direct3D 12/DXIL, plus the console's memory, file, audio and input APIs. Developed and tested against one title so far; contains no game files.",
-      "stars": 3410,
-      "language": "Rust",
-      "url": "https://github.com/readmet3xt-lab/foxhound",
+      "full_name": "mxhm11cr/WSM",
+      "name": "WSM",
+      "owner": "mxhm11cr",
+      "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+      "stars": 3412,
+      "language": "C++",
+      "url": "https://github.com/mxhm11cr/WSM",
       "topics": []
+    },
+    {
+      "full_name": "baidu/Unlimited-SVG",
+      "name": "Unlimited-SVG",
+      "owner": "baidu",
+      "description": "Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything",
+      "stars": 2874,
+      "language": "Python",
+      "url": "https://github.com/baidu/Unlimited-SVG",
+      "topics": []
+    },
+    {
+      "full_name": "Nwflower/Reims-Go",
+      "name": "Reims-Go",
+      "owner": "Nwflower",
+      "description": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
+      "stars": 2400,
+      "language": "Go",
+      "url": "https://github.com/Nwflower/Reims-Go",
+      "topics": [
+        "golang",
+        "gpu-acceleration",
+        "macos"
+      ]
     }
   ]
 }
