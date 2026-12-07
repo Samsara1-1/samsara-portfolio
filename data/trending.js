@@ -1,12 +1,12 @@
 window.TRENDING_DATA = {
-  "fetched_at": "2026-12-06T08:31:53Z",
+  "fetched_at": "2026-12-07T09:26:31Z",
   "repos": [
     {
       "full_name": "wrong-nebula/forma",
       "name": "forma",
       "owner": "wrong-nebula",
       "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
-      "stars": 10379,
+      "stars": 11880,
       "language": "Rust",
       "url": "https://github.com/wrong-nebula/forma",
       "topics": [
@@ -20,9 +20,19 @@ window.TRENDING_DATA = {
       "name": "nvdriver",
       "owner": "nvdriver",
       "description": "暂无描述",
-      "stars": 7144,
+      "stars": 7422,
       "language": "Rust",
       "url": "https://github.com/nvdriver/nvdriver",
+      "topics": []
+    },
+    {
+      "full_name": "larpcity/larp",
+      "name": "larp",
+      "owner": "larpcity",
+      "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+      "stars": 7162,
+      "language": "HLSL",
+      "url": "https://github.com/larpcity/larp",
       "topics": []
     },
     {
@@ -30,7 +40,7 @@ window.TRENDING_DATA = {
       "name": "llm.asm",
       "owner": "alesha-pro",
       "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
-      "stars": 6204,
+      "stars": 6480,
       "language": "Assembly",
       "url": "https://github.com/alesha-pro/llm.asm",
       "topics": [
@@ -44,7 +54,7 @@ window.TRENDING_DATA = {
       "name": "opengame",
       "owner": "nexu-io",
       "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
-      "stars": 5707,
+      "stars": 5944,
       "language": "TypeScript",
       "url": "https://github.com/nexu-io/opengame",
       "topics": [
@@ -58,7 +68,7 @@ window.TRENDING_DATA = {
       "name": "Reloc",
       "owner": "Reukix",
       "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
-      "stars": 4940,
+      "stars": 5019,
       "language": "Swift",
       "url": "https://github.com/Reukix/Reloc",
       "topics": []
@@ -68,7 +78,7 @@ window.TRENDING_DATA = {
       "name": "f-ck_data_brokers",
       "owner": "gary23w",
       "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
-      "stars": 4728,
+      "stars": 4870,
       "language": "Python",
       "url": "https://github.com/gary23w/f-ck_data_brokers",
       "topics": [
@@ -78,37 +88,13 @@ window.TRENDING_DATA = {
       ]
     },
     {
-      "full_name": "DeadInternetStudios/100x-engineer-skill",
-      "name": "100x-engineer-skill",
-      "owner": "DeadInternetStudios",
-      "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
-      "stars": 4550,
-      "language": "JavaScript",
-      "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
-      "topics": [
-        "agent-skills",
-        "ai-agents",
-        "claude-code"
-      ]
-    },
-    {
       "full_name": "mxhm11cr/WSM",
       "name": "WSM",
       "owner": "mxhm11cr",
       "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
-      "stars": 3915,
+      "stars": 4695,
       "language": "C++",
       "url": "https://github.com/mxhm11cr/WSM",
-      "topics": []
-    },
-    {
-      "full_name": "gamingwithhomie/larp",
-      "name": "larp",
-      "owner": "gamingwithhomie",
-      "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
-      "stars": 3274,
-      "language": "HLSL",
-      "url": "https://github.com/gamingwithhomie/larp",
       "topics": []
     },
     {
@@ -116,10 +102,24 @@ window.TRENDING_DATA = {
       "name": "Unlimited-SVG",
       "owner": "baidu",
       "description": "Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything",
-      "stars": 3096,
+      "stars": 3624,
       "language": "Python",
       "url": "https://github.com/baidu/Unlimited-SVG",
       "topics": []
+    },
+    {
+      "full_name": "Nwflower/Reims-Go",
+      "name": "Reims-Go",
+      "owner": "Nwflower",
+      "description": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
+      "stars": 2858,
+      "language": "Go",
+      "url": "https://github.com/Nwflower/Reims-Go",
+      "topics": [
+        "golang",
+        "gpu-acceleration",
+        "macos"
+      ]
     }
   ]
 }
