@@ -1,12 +1,12 @@
 window.TRENDING_DATA = {
-  "fetched_at": "2026-12-23T06:52:59Z",
+  "fetched_at": "2026-12-24T07:01:29Z",
   "repos": [
     {
       "full_name": "walidboulanouar/freefall",
       "name": "freefall",
       "owner": "walidboulanouar",
       "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-      "stars": 40643,
+      "stars": 41962,
       "language": "Python",
       "url": "https://github.com/walidboulanouar/freefall",
       "topics": [
@@ -20,7 +20,7 @@ window.TRENDING_DATA = {
       "name": "rattle",
       "owner": "anthropics",
       "description": "暂无描述",
-      "stars": 31793,
+      "stars": 32590,
       "language": "Rust",
       "url": "https://github.com/anthropics/rattle",
       "topics": []
@@ -30,7 +30,7 @@ window.TRENDING_DATA = {
       "name": "mitnc",
       "owner": "the-shop",
       "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
-      "stars": 22512,
+      "stars": 23680,
       "language": "N/A",
       "url": "https://github.com/the-shop/mitnc",
       "topics": []
@@ -40,37 +40,23 @@ window.TRENDING_DATA = {
       "name": "NoModem",
       "owner": "jonathanmuller",
       "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
-      "stars": 10719,
+      "stars": 11100,
       "language": "C",
       "url": "https://github.com/jonathanmuller/NoModem",
       "topics": []
     },
     {
-      "full_name": "51bodila/all-uncensored-ai",
-      "name": "all-uncensored-ai",
-      "owner": "51bodila",
-      "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-      "stars": 8436,
-      "language": "Python",
-      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "full_name": "anomalyco/blood",
+      "name": "blood",
+      "owner": "anomalyco",
+      "description": "A stupidly fast language for building anything.",
+      "stars": 7991,
+      "language": "C",
+      "url": "https://github.com/anomalyco/blood",
       "topics": [
-        "abliterated",
+        "blood",
         "cli",
-        "gguf"
-      ]
-    },
-    {
-      "full_name": "ACE-Music/ACE-Music-V1-Flash",
-      "name": "ACE-Music-V1-Flash",
-      "owner": "ACE-Music",
-      "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
-      "stars": 7838,
-      "language": "Python",
-      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
-      "topics": [
-        "llama-cpp",
-        "local-ai",
-        "looped-transformer"
+        "compiler"
       ]
     },
     {
@@ -78,7 +64,7 @@ window.TRENDING_DATA = {
       "name": "opensky",
       "owner": "saadkamal",
       "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
-      "stars": 7559,
+      "stars": 7932,
       "language": "JavaScript",
       "url": "https://github.com/saadkamal/opensky",
       "topics": [
@@ -88,11 +74,25 @@ window.TRENDING_DATA = {
       ]
     },
     {
+      "full_name": "ACE-Music/ACE-Music-V1-Flash",
+      "name": "ACE-Music-V1-Flash",
+      "owner": "ACE-Music",
+      "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+      "stars": 7749,
+      "language": "Python",
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "topics": [
+        "llama-cpp",
+        "local-ai",
+        "looped-transformer"
+      ]
+    },
+    {
       "full_name": "azakhary/humanoit",
       "name": "humanoit",
       "owner": "azakhary",
       "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
-      "stars": 6942,
+      "stars": 7323,
       "language": "JavaScript",
       "url": "https://github.com/azakhary/humanoit",
       "topics": []
@@ -101,29 +101,25 @@ window.TRENDING_DATA = {
       "full_name": "lymvista/DeskDive",
       "name": "DeskDive",
       "owner": "lymvista",
-      "description": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
-      "stars": 5560,
+      "description": "Native Rust alternative to OpenAI Skydive (~14-17 MB) for Linux, macOS & Windows. <6 ms capture, instant takeover, zero telemetry, DeepSeek/Ollama/any model + MCP.",
+      "stars": 5946,
       "language": "Rust",
       "url": "https://github.com/lymvista/DeskDive",
       "topics": [
+        "claude-code",
         "codex",
-        "computer-use",
-        "computer-use-agent"
+        "computer-use"
       ]
     },
     {
-      "full_name": "anomalyco/blood",
-      "name": "blood",
-      "owner": "anomalyco",
-      "description": "A stupidly fast language for building anything.",
-      "stars": 4714,
-      "language": "C",
-      "url": "https://github.com/anomalyco/blood",
-      "topics": [
-        "algebraic-effects",
-        "blood",
-        "cli"
-      ]
+      "full_name": "21ar/open-ui",
+      "name": "open-ui",
+      "owner": "21ar",
+      "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
+      "stars": 3794,
+      "language": "Python",
+      "url": "https://github.com/21ar/open-ui",
+      "topics": []
     }
   ]
 }
