@@ -1,22 +1,12 @@
 {
-  "fetched_at": "2026-12-30T07:36:39Z",
+  "fetched_at": "2026-12-31T07:41:26Z",
   "repos": [
-    {
-      "full_name": "anthropics/rattle",
-      "name": "rattle",
-      "owner": "anthropics",
-      "description": "暂无描述",
-      "stars": 34420,
-      "language": "Rust",
-      "url": "https://github.com/anthropics/rattle",
-      "topics": []
-    },
     {
       "full_name": "the-shop/mitnc",
       "name": "mitnc",
       "owner": "the-shop",
       "description": "MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI research restrictions or VIP gating",
-      "stars": 26182,
+      "stars": 26489,
       "language": "N/A",
       "url": "https://github.com/the-shop/mitnc",
       "topics": []
@@ -26,19 +16,9 @@
       "name": "smooth",
       "owner": "fursonek",
       "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
-      "stars": 12457,
+      "stars": 13589,
       "language": "Rust",
       "url": "https://github.com/fursonek/smooth",
-      "topics": []
-    },
-    {
-      "full_name": "jonathanmuller/NoModem",
-      "name": "NoModem",
-      "owner": "jonathanmuller",
-      "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
-      "stars": 12382,
-      "language": "C",
-      "url": "https://github.com/jonathanmuller/NoModem",
       "topics": []
     },
     {
@@ -46,7 +26,7 @@
       "name": "alma",
       "owner": "yetone",
       "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
-      "stars": 8149,
+      "stars": 8363,
       "language": "Go",
       "url": "https://github.com/yetone/alma",
       "topics": []
@@ -56,7 +36,7 @@
       "name": "bloodshot",
       "owner": "anomalyco",
       "description": "A code-first film studio written in Blood",
-      "stars": 7120,
+      "stars": 7938,
       "language": "C",
       "url": "https://github.com/anomalyco/bloodshot",
       "topics": []
@@ -66,7 +46,7 @@
       "name": "open-ui",
       "owner": "21ar",
       "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
-      "stars": 6438,
+      "stars": 6765,
       "language": "Python",
       "url": "https://github.com/21ar/open-ui",
       "topics": []
@@ -76,7 +56,7 @@
       "name": "blood-browser",
       "owner": "context-dot-dev",
       "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
-      "stars": 5118,
+      "stars": 5658,
       "language": "JavaScript",
       "url": "https://github.com/context-dot-dev/blood-browser",
       "topics": [
@@ -90,7 +70,7 @@
       "name": "bob",
       "owner": "Bndrwe",
       "description": "A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependencies.",
-      "stars": 5051,
+      "stars": 5325,
       "language": "Python",
       "url": "https://github.com/Bndrwe/bob",
       "topics": [
@@ -100,18 +80,42 @@
       ]
     },
     {
-      "full_name": "PycKamil/skyfall",
-      "name": "skyfall",
-      "owner": "PycKamil",
-      "description": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
-      "stars": 3356,
-      "language": "Swift",
-      "url": "https://github.com/PycKamil/skyfall",
+      "full_name": "zhinea/tinydroid",
+      "name": "tinydroid",
+      "owner": "zhinea",
+      "description": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
+      "stars": 3955,
+      "language": "Rust",
+      "url": "https://github.com/zhinea/tinydroid",
       "topics": [
-        "ai",
-        "apple-silicon",
-        "computer-use"
+        "adb",
+        "android",
+        "android-emulator"
       ]
+    },
+    {
+      "full_name": "everettjf/PocketNT",
+      "name": "PocketNT",
+      "owner": "everettjf",
+      "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
+      "stars": 3636,
+      "language": "C++",
+      "url": "https://github.com/everettjf/PocketNT",
+      "topics": [
+        "android",
+        "arm64",
+        "compatibility-layer"
+      ]
+    },
+    {
+      "full_name": "Taichu-AI/ZDTaichu5.1-4B",
+      "name": "ZDTaichu5.1-4B",
+      "owner": "Taichu-AI",
+      "description": "ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action",
+      "stars": 3523,
+      "language": "Python",
+      "url": "https://github.com/Taichu-AI/ZDTaichu5.1-4B",
+      "topics": []
     }
   ]
 }
